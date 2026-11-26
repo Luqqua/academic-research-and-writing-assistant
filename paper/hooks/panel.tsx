@@ -22,7 +22,7 @@
 // mobile app has no Input or Select, so choices are buttons there.
 
 import { atom, read, update } from 'claude-code'
-import type { EngineInterface, Register } from 'claude-code'
+import type { EngineInterface, Register, RenderChildren } from 'claude-code'
 
 import type {
   PanelChapter, PanelChoice, PanelClaim, PanelData, PanelSetting, PanelStep, PanelTab, PanelTone,
@@ -279,7 +279,7 @@ export const register: Register = (on, options) => {
       <Text key={key} dimColor>{L.folder}: {absolute(path)}</Text>
     )
     // Two equal ways on side by side where the pane is wide enough, else one below the other.
-    const pair = <E,>(first: E, second: E | null | undefined) => !second ? first
+    const pair = (first: RenderChildren, second: RenderChildren | null | undefined) => !second ? first
       : width >= 72 ? (
         <Box flexDirection="row" columnGap={1}>
           <Box width={Math.floor((width - 1) / 2)}>{first}</Box>
