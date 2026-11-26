@@ -1,0 +1,14 @@
+{
+  "name": "paper-local",
+  "description": "Marketplace of the plugin 'paper' (research assistant for academic papers in business and economics)",
+  "owner": {
+    "name": "Luqqua"
+  },
+  "plugins": [
+    {
+      "name": "paper",
+      "source": "./paper",
+      "description": "Research assistant for academic papers in business and economics: topic, literature (EconBiz, OpenAlex, CORE; Google Scholar if switched on), outline, writing, and checking every citation against its source, with a panel beside the chat. English and German."
+    }
+  ]
+}

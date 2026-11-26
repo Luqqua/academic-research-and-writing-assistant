@@ -1,0 +1,33 @@
+{
+  "name": "econbiz",
+  "description": "EconBiz (ZBW), public search API, via the bundled server econbiz",
+  "description_de": "EconBiz (ZBW), öffentliche Such-API, über den mitgelieferten Server econbiz",
+  "tested_version": "api v1 (checked 2026-10-23)",
+  "tool_prefix": "mcp__plugin_paper_econbiz__",
+  "tools": {
+    "search_econbiz": {"role": "search", "filters": {"year": ["year_from", "year_to"], "language": "languages", "type": "type"}},
+    "get_econbiz_record": {"role": "register"}
+  },
+  "blocked": [],
+  "results_path": "results",
+  "fields": {
+    "id": "id",
+    "title": "title",
+    "authors": ["creator", "contributor"],
+    "year": "date[0]",
+    "doi": "identifier_number",
+    "source": "isPartOf[0]",
+    "series": "series[0]",
+    "publisher": "publisher[0]",
+    "type": "type",
+    "type_genre": "type_genre",
+    "language": "language[0]",
+    "access": "accessRights",
+    "links": "identifier_url",
+    "snippet": "abstract",
+    "pdf_url": null
+  },
+  "url_template": "https://www.econbiz.de/Record/{id}",
+  "pdf_from_links": true,
+  "type_rules": "econbiz"
+}

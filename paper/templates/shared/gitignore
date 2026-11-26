@@ -1,0 +1,8 @@
+# Plugin "paper"
+.env
+_versions/
+02_literature/inbox/*.pdf
+02_literature/inbox/*.md
+02_literature/inbox/sample/
+.DS_Store
+_work/

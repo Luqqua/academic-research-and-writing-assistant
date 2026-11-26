@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(paper *)"
+    ],
+    "ask": [
+      "Bash(paper data run *)",
+      "Bash(*paper_cli.py* data run *)",
+      "Bash(*run.sh cli data run *)"
+    ],
+    "deny": [
+      "Edit(/state.json)",
+      "Edit(/STATUS.md)",
+      "Edit(/sources.csv)",
+      "Edit(/refs.bib)",
+      "Edit(/02_literature/candidates.csv)",
+      "Edit(/02_literature/selection.json)",
+      "Edit(/02_literature/review.json)",
+      "Edit(/02_literature/raw/**)",
+      "Edit(/02_literature/inbox/**)",
+      "Edit(/sources/**)",
+      "Edit(/05_check/claims.csv)",
+      "Edit(/logs/user_inputs.jsonl)",
+      "Edit(/logs/decisions.md)",
+      "Edit(/logs/.integrity.json)",
+      "Edit(/_versions/**)",
+      "Edit(/07_data/raw_data/**)",
+      "Edit(/main.tex)",
+      "Read(/02_literature/inbox/*.md)",
+      "Read(/02_literature/inbox/*.pdf)",
+      "Read(/02_literature/inbox/*.json)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Edit(/03_outline/assignment.csv)",
+      "Edit(/02_literature/self_fetch.json)",
+      "Edit(/logs/.search_run.json)",
+      "Edit(/.claude/settings.json)",
+      "Edit(/.claude/settings.local.json)",
+      "WebSearch",
+      "WebFetch"
+    ]
+  }
+}

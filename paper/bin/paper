@@ -1,0 +1,5 @@
+#!/bin/sh
+# Entry command of the plugin "paper". In the PATH of the Bash tool while the plugin is active.
+# Python is found by scripts/run.sh, the same way as for hooks and panel; "paper setup python" needs none.
+DIR=$(cd "$(dirname "$0")/.." && pwd)
+exec /bin/sh "$DIR/scripts/run.sh" cli "$@"

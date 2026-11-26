@@ -1,0 +1,42 @@
+{
+  "name": "core",
+  "description": "CORE (core.ac.uk), open access full texts from repositories, via the bundled server core (key optional, in the plugin settings)",
+  "description_de": "CORE (core.ac.uk), freie Volltexte aus Repositorien, über den mitgelieferten Server core (Schlüssel optional, in den Plugin-Einstellungen)",
+  "tested_version": "api v3 (checked 2026-10-26)",
+  "tool_prefix": "mcp__plugin_paper_core__",
+  "tools": {
+    "search_core": {
+      "role": "search",
+      "filters": {
+        "year": [
+          "year_from",
+          "year_to"
+        ]
+      }
+    },
+    "get_core_work": {
+      "role": "register"
+    }
+  },
+  "blocked": [],
+  "results_path": "results",
+  "fields": {
+    "id": "id",
+    "title": "title",
+    "authors": "authors[].name",
+    "year": "yearPublished",
+    "doi": "doi",
+    "source": "journals[0].title",
+    "publisher": "publisher",
+    "type": "documentType",
+    "language": "language.code",
+    "links": "sourceFulltextUrls",
+    "snippet": "abstract",
+    "pdf_url": "downloadUrl"
+  },
+  "url_template": "https://core.ac.uk/works/{id}",
+  "block_errors": [
+    "CoreRateLimit",
+    "CoreKeyRejected"
+  ]
+}

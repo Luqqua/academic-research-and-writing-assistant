@@ -1,0 +1,75 @@
+{
+  "name": "paper",
+  "displayName": "Paper – Research Assistant",
+  "version": "1.0.0-rc.3",
+  "description": "Research assistant for academic papers in business and economics: topic, literature (EconBiz, OpenAlex, CORE; Google Scholar if switched on), outline, writing, and checking every citation against its source, with a panel beside the chat. English and German.",
+  "author": {
+    "name": "Luqqua"
+  },
+  "homepage": "https://github.com/Luqqua/academic-research-and-writing-assistant",
+  "repository": "https://github.com/Luqqua/academic-research-and-writing-assistant",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "claude-code",
+    "claude-plugin",
+    "academic-research",
+    "academic-writing",
+    "research-assistant",
+    "thesis",
+    "citations",
+    "literature",
+    "econbiz",
+    "openalex",
+    "business",
+    "economics"
+  ],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "ui_language": {
+      "type": "string",
+      "title": "Language / Sprache (en, de)",
+      "description": "Language in which the plugin talks to you: en = English, de = Deutsch. Empty = the language of your computer. Each project can override it in project.md.",
+      "default": ""
+    },
+    "crossref_mailto": {
+      "type": "string",
+      "title": "E-mail for Crossref",
+      "description": "Optional. Your own e-mail address as contact for Crossref, which checks citation data. With it, requests go to Crossref's more reliable 'polite pool' and Crossref can contact you instead of blocking if there is a problem. No account, no newsletter. Only sent to Crossref, never stored in project files. Works without it too.",
+      "default": ""
+    },
+    "openalex_api_key": {
+      "type": "string",
+      "title": "OpenAlex API key",
+      "description": "Optional. Free key from openalex.org. Without it OpenAlex (search, versions, retractions) works on a small free daily budget shared with everyone on your network; with it you get your own budget.",
+      "sensitive": true
+    },
+    "core_api_key": {
+      "type": "string",
+      "title": "CORE API key",
+      "description": "Optional. Free key from core.ac.uk (open access full texts from repositories). Without it CORE answers only a few searches at a time; with it, new projects search CORE too. Only sent to CORE.",
+      "sensitive": true
+    },
+    "semantic_scholar_api_key": {
+      "type": "string",
+      "title": "Semantic Scholar API key (optional)",
+      "description": "Optional. Only passed on to ScholarMCP.",
+      "sensitive": true
+    },
+    "scholar_delay_ms": {
+      "type": "number",
+      "title": "Delay between Google Scholar queries (ms)",
+      "description": "Spares Google Scholar and lowers the risk of a block. Default 1000, allowed 250 to 5000.",
+      "default": 1000,
+      "min": 250,
+      "max": 5000
+    },
+    "results_per_query": {
+      "type": "number",
+      "title": "Hits per search",
+      "description": "How many hits each literature search brings, 1 to 20 (20 is the most the search services return). More hits find more usable full texts but make the search and the rating take longer. Default 20. A project can set its own value in project.md (results_per_query).",
+      "default": 20,
+      "min": 1,
+      "max": 20
+    }
+  }
+}

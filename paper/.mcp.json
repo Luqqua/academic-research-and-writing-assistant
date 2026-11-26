@@ -1,0 +1,48 @@
+{
+  "mcpServers": {
+    "scholar": {
+      "command": "sh",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/scripts/start_scholar_mcp.sh"
+      ],
+      "env": {
+        "SCHOLAR_REQUEST_DELAY_MS": "${user_config.scholar_delay_ms}",
+        "RESEARCH_OPENALEX_API_KEY": "${user_config.openalex_api_key}",
+        "RESEARCH_SEMANTIC_SCHOLAR_API_KEY": "${user_config.semantic_scholar_api_key}",
+        "PAPER_UI_LANGUAGE": "${user_config.ui_language}"
+      }
+    },
+    "econbiz": {
+      "command": "sh",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/scripts/run.sh",
+        "econbiz"
+      ],
+      "env": {
+        "PAPER_UI_LANGUAGE": "${user_config.ui_language}"
+      }
+    },
+    "openalex": {
+      "command": "sh",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/scripts/run.sh",
+        "openalex"
+      ],
+      "env": {
+        "PAPER_OPENALEX_KEY": "${user_config.openalex_api_key}",
+        "PAPER_UI_LANGUAGE": "${user_config.ui_language}"
+      }
+    },
+    "core": {
+      "command": "sh",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/scripts/run.sh",
+        "core"
+      ],
+      "env": {
+        "PAPER_CORE_KEY": "${user_config.core_api_key}",
+        "PAPER_UI_LANGUAGE": "${user_config.ui_language}"
+      }
+    }
+  }
+}

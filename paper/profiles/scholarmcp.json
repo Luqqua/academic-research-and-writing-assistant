@@ -1,0 +1,31 @@
+{
+  "name": "scholarmcp",
+  "description": "Google Scholar via ScholarMCP (lstudlo, MIT), bundled with the plugin",
+  "description_de": "Google Scholar über ScholarMCP (lstudlo, MIT), gebündelt im Plugin",
+  "tested_version": "1.2.0",
+  "tool_prefix": "mcp__plugin_paper_scholar__",
+  "tools": {
+    "search_google_scholar_key_words": {"role": "search"},
+    "search_google_scholar_advanced": {"role": "search", "filters": {"year": "year_range"}},
+    "get_author_info": {"role": "author"},
+    "search_literature_graph": {"role": "register"}
+  },
+  "blocked": [
+    "ingest_paper_fulltext", "get_ingestion_status", "extract_granular_paper_details",
+    "suggest_contextual_citations", "build_reference_list", "validate_manuscript_citations"
+  ],
+  "results_path": "results",
+  "fields": {
+    "title": "Title",
+    "authors": "Authors",
+    "year": "Year",
+    "snippet": "Abstract",
+    "url": "URL",
+    "pdf_url": "PDFURL",
+    "versions_url": "VersionsURL",
+    "cited_by": "CitedBy",
+    "doi": null
+  },
+  "author_line": "scholar",
+  "block_errors": ["ScholarBlockedError"]
+}

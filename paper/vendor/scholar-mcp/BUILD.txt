@@ -1,0 +1,2 @@
+scholar-mcp 1.2.0, bundled with esbuild 0.27.7 on 2026-10-24
+sha256 1268895ad297365015213074a004f609b3da41650e4cad3c6ef862eb46eec735
