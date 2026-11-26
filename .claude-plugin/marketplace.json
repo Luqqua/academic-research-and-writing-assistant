@@ -1,6 +1,6 @@
 {
-  "name": "paper-local",
-  "description": "Marketplace of the plugin 'paper' (research assistant for academic papers in business and economics)",
+  "name": "academic-research-and-writing-assistant",
+  "description": "Academic Research and Writing Assistant: the Claude Code plugin 'paper' for academic papers in business and economics",
   "owner": {
     "name": "Luqqua"
   },

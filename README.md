@@ -132,11 +132,11 @@ if you switch on the search in Google Scholar. Pandoc and TeX are only for the W
    Terminal: `python3 --version`.
 2. **Create the plugin's environment and install the PDF reader** (Terminal; this is exactly what the setup does):
    ```
-   python3 -m venv ~/.claude/plugins/data/paper-paper-local/.venv
-   ~/.claude/plugins/data/paper-paper-local/.venv/bin/python -m pip install pypdfium2==5.9.0
+   python3 -m venv ~/.claude/plugins/data/paper-academic-research-and-writing-assistant/.venv
+   ~/.claude/plugins/data/paper-academic-research-and-writing-assistant/.venv/bin/python -m pip install pypdfium2==5.9.0
    ```
-   The folder `~/.claude/plugins/data/paper-paper-local` is the plugin's data folder if you installed it from the
-   marketplace `paper-local`; `paper setup check --json` shows the real one as `data_folder`.
+   The folder `~/.claude/plugins/data/paper-academic-research-and-writing-assistant` is the plugin's data folder if you installed it from the
+   marketplace `academic-research-and-writing-assistant`; `paper setup check --json` shows the real one as `data_folder`.
 3. **Only if you want them:** Node.js, Pandoc or TeX as in the table above.
 4. **Start a new chat** and ask Claude to run `paper setup check`. "PDFs lesen / Reading PDFs" should show a tick.
 

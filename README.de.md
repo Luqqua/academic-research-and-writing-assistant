@@ -136,11 +136,11 @@ nur, wenn du die Suche in Google Scholar einschaltest. Pandoc und TeX sind nur f
    Terminal prüfen: `python3 --version`.
 2. **Die Umgebung des Plugins anlegen und den PDF-Leser installieren** (Terminal; genau das tut auch die Einrichtung):
    ```
-   python3 -m venv ~/.claude/plugins/data/paper-paper-local/.venv
-   ~/.claude/plugins/data/paper-paper-local/.venv/bin/python -m pip install pypdfium2==5.9.0
+   python3 -m venv ~/.claude/plugins/data/paper-academic-research-and-writing-assistant/.venv
+   ~/.claude/plugins/data/paper-academic-research-and-writing-assistant/.venv/bin/python -m pip install pypdfium2==5.9.0
    ```
-   Der Ordner `~/.claude/plugins/data/paper-paper-local` ist der Datenordner des Plugins, wenn du es aus dem
-   Marketplace `paper-local` installiert hast; `paper setup check --json` zeigt den echten als `data_folder`.
+   Der Ordner `~/.claude/plugins/data/paper-academic-research-and-writing-assistant` ist der Datenordner des Plugins, wenn du es aus dem
+   Marketplace `academic-research-and-writing-assistant` installiert hast; `paper setup check --json` zeigt den echten als `data_folder`.
 3. **Nur wenn du sie willst:** Node.js, Pandoc oder TeX wie in der Tabelle oben.
 4. **Neuen Chat starten** und Claude bitten, `paper setup check` auszuführen. „PDFs lesen“ sollte einen Haken zeigen.
 
